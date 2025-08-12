@@ -26,6 +26,9 @@ export default function LoginPage(){
         {err && <p style={{color:'crimson'}}>{err}</p>}
         <button type="submit" style={{width:'100%',padding:12}}>Entrar</button>
       </form>
+      <p style={{marginTop:12}}>
+        Não tem conta? <a href="/cadastrar">Criar conta</a>
+      </p>
     </div>
   );
 }
